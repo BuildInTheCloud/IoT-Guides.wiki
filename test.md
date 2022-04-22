@@ -1,1 +1,1 @@
-test[gdgfd](./dev-setup.md)
+test[gdgfd](https://github.com/BuildInTheCloud/IoT-Guides/wiki/dev-setup.md)
