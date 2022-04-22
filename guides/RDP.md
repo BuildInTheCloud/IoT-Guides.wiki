@@ -1,4 +1,4 @@
-[< HOME](../README.md)
+[< HOME](../Home)
 # How to setup RDP on Pi
 
 ## Setup

@@ -1,5 +1,5 @@
-[< HOME](../README.md)
-# sparkfun-Qwiic-HAT.md
+[< HOME](../Home)
+# sparkfun Qwiic HAT
 
 ## NPM Packages
 1. []()

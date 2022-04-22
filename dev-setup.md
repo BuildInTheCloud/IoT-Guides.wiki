@@ -1,4 +1,4 @@
-[< HOME](./README)
+[< HOME](./Home)
 # Using Pi as dev box
 1. Update
    1. sudo apt-get update

@@ -1,4 +1,4 @@
-[< HOME](../README.md)
+[< HOME](../Home)
 # Waveshare PN532 NFC HAT
 [Buy on Aamazon](https://www.amazon.com/dp/B07WHGFN6Z?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 

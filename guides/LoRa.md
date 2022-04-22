@@ -1,4 +1,4 @@
-[< HOME](../README.md)
+[< HOME](../Home)
 # LoRa
 
 ## NPM Packages
