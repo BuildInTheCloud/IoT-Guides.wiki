@@ -9,23 +9,23 @@
 ## Common Arduino Tasks
 
 ## Setup Guides
-1. [Using Pi as dev box](./dev-setup.md)
-2. [How to setup RDP](./guides/RDP.md)
-3. [HackRf One](./guides/HackRf-One.md)
-4. [LoRa](./guides/LoRa.md)
-5. [MQTT](./guides/MQTT.md)
+1. [Using Pi as dev box](./dev-setup)
+2. [How to setup RDP](./guides/RDP)
+3. [HackRf One](./guides/HackRf-One)
+4. [LoRa](./guides/LoRa)
+5. [MQTT](./guides/MQTT)
 6. [OpenRazer](https://openrazer.github.io/)
-7. [Ansible](./guides/ansible.md)
+7. [Ansible](./guides/ansible)
 
 ## Boards
-1. [Waveshare PN532-NFC-Hat](./boards/waveshare-pn532-nfc-hat.md)
-2. [Heltec](./boards/heltec.md)
+1. [Waveshare PN532-NFC-Hat](./boards/waveshare-pn532-nfc-hat)
+2. [Heltec](./boards/heltec)
 
 ## Builds
-1. [piAP](./projects/piAP.md)
-2. [piDev](./projects/piDev.md)
-3. [piTouch](./projects/piTouch.md)
-4. [piTouchMini](./projects/piTouchMini.md)
+1. [piAP](./projects/piAP)
+2. [piDev](./projects/piDev)
+3. [piTouch](./projects/piTouch)
+4. [piTouchMini](./projects/piTouchMini)
 
 ## iOS from Windows
 1. [Using nvm on Windows](https://www.damirscorner.com/blog/posts/20211126-UsingNvmOnWindows.html)
