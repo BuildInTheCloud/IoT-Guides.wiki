@@ -1,1 +1,0 @@
-test[gdgfd](/BuildInTheCloud/IoT-Guides/wiki/dev-setup)
