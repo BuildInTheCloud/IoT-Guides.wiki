@@ -10,7 +10,7 @@
 
 ## Setup Guides
 1. [Using Pi as dev box](dev-setup)
-2. [How to setup RDP](/BuildInTheCloud/IoT-Guides/wik/guides/RDP)
+2. [How to setup RDP](/BuildInTheCloud/IoT-Guides/wik/guides/RDP.md)
 3. [HackRf One](BuildInTheCloud/IoT-Guides/wik/guides/HackRf-One)
 4. [LoRa](./guides/LoRa)
 5. [MQTT](./guides/MQTT)
