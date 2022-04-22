@@ -1,1 +1,1 @@
-test[gdgfd](dev-setup.md)
+test[gdgfd](/wiki/dev-setup.md)
