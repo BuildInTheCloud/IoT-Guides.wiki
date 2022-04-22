@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # Adafruit
 
 ## NPM Packages

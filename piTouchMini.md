@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # piTouchMini
 
 ## Parts List

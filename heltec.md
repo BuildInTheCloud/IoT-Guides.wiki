@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # HelTec
 1. [Heltec Automation Docs](https://heltec-automation-docs.readthedocs.io/en/latest/)
 

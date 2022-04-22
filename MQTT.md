@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # MQTT
 [mqtt.org](https://mqtt.org/)
 

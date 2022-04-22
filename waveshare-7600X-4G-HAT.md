@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # Waveshare SIM7600X 4G HAT
 
 ## NPM Packages

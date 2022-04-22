@@ -10,22 +10,22 @@
 
 ## Setup Guides
 1. [Using Pi as dev box](dev-setup)
-2. [How to setup RDP](/BuildInTheCloud/IoT-Guides/wik/guides/RDP.md)
-3. [HackRf One](BuildInTheCloud/IoT-Guides/wik/guides/HackRf-One)
-4. [LoRa](./guides/LoRa)
-5. [MQTT](./guides/MQTT)
+2. [How to setup RDP](RDP)
+3. [HackRf One](HackRf-One)
+4. [LoRa](LoRa)
+5. [MQTT](MQTT)
 6. [OpenRazer](https://openrazer.github.io/)
-7. [Ansible](./guides/ansible)
+7. [Ansible](ansible)
 
 ## Boards
-1. [Waveshare PN532-NFC-Hat](./boards/waveshare-pn532-nfc-hat)
-2. [Heltec](./boards/heltec)
+1. [Waveshare PN532-NFC-Hat](waveshare-pn532-nfc-hat)
+2. [Heltec](heltec)
 
 ## Builds
-1. [piAP](./projects/piAP)
-2. [piDev](./projects/piDev)
-3. [piTouch](./projects/piTouch)
-4. [piTouchMini](./projects/piTouchMini)
+1. [piAP](piAP)
+2. [piDev](piDev)
+3. [piTouch](piTouch)
+4. [piTouchMini](piTouchMini)
 
 ## iOS from Windows
 1. [Using nvm on Windows](https://www.damirscorner.com/blog/posts/20211126-UsingNvmOnWindows.html)

@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # How to setup RDP on Pi
 
 ## Setup

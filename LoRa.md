@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # LoRa
 
 ## NPM Packages

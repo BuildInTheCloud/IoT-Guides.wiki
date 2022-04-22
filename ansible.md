@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # Ansible
 Site: https://docs.ansible.com/
 

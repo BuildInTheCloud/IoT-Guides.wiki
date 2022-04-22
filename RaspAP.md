@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # RaspAP
 site: https://raspap.com/
 

@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # HackRf One
 
 ## NPM Packages

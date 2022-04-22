@@ -1,4 +1,4 @@
-[< HOME](../Home)
+[< HOME](Home)
 # pi Access Point / Router
 
 ## Base Pi Setup
